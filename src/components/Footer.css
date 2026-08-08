@@ -1,0 +1,212 @@
+/* Footer.css */
+
+.footer {
+  background: #000;
+  border-top: 1px solid var(--clr-border);
+  padding-block: var(--sp-3xl) var(--sp-xl);
+}
+
+.footer-inner {
+  display: grid;
+  gap: var(--sp-3xl);
+  margin-bottom: var(--sp-2xl);
+}
+
+/* ── Brand column ── */
+.footer-brand {}
+
+.footer-logo-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: var(--sp-md);
+}
+
+.footer-logo-img {
+  width: 44px;
+  height: 44px;
+  border-radius: 10px;
+  object-fit: cover;
+  border: 1.5px solid rgba(255,190,0,0.3);
+  flex-shrink: 0;
+}
+
+.footer-logo {
+  font-size: var(--text-xl);
+  font-weight: 800;
+  color: var(--clr-heading);
+  letter-spacing: -0.02em;
+  line-height: 1;
+}
+
+.footer-logo span {
+  color: var(--clr-accent);
+  font-style: italic;
+}
+
+.footer-tagline {
+  font-size: var(--text-sm);
+  color: var(--clr-text-muted);
+  margin-bottom: var(--sp-xs);
+}
+
+.footer-perfect-badge {
+  display: inline-block;
+  font-size: 0.62rem;
+  font-weight: 700;
+  letter-spacing: 0.15em;
+  text-transform: uppercase;
+  color: #000;
+  background: linear-gradient(90deg, #ffbe00, #ffe066, #ffbe00);
+  background-size: 200% auto;
+  padding: 3px 10px;
+  border-radius: 999px;
+  animation: shineText 3s linear infinite;
+  margin-bottom: var(--sp-md);
+}
+
+.footer-address {
+  font-size: var(--text-sm);
+  color: var(--clr-text-muted);
+  line-height: 1.7;
+}
+
+/* ── Social/contact icons ── */
+.footer-icons {
+  display: flex;
+  gap: var(--sp-md);
+  margin-top: var(--sp-lg);
+}
+
+.footer-icon-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  background: var(--clr-surface);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-md);
+  color: var(--clr-text-muted);
+  transition: all var(--transition-base);
+}
+
+.footer-icon-btn:hover {
+  background: var(--clr-accent-dim);
+  border-color: var(--clr-accent);
+  color: var(--clr-accent);
+  transform: translateY(-2px);
+}
+
+/* ── Nav links column ── */
+.footer-nav-col {}
+
+.footer-nav-title {
+  font-size: var(--text-sm);
+  font-weight: 700;
+  color: var(--clr-heading);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--sp-lg);
+}
+
+.footer-nav-links {
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-sm);
+}
+
+.footer-nav-link {
+  font-size: var(--text-sm);
+  color: var(--clr-text-muted);
+  transition: color var(--transition-fast);
+}
+
+.footer-nav-link:hover {
+  color: var(--clr-accent);
+}
+
+/* ── Hours column ── */
+.footer-hours-col {}
+
+.footer-hours-row {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--sp-md);
+  font-size: var(--text-sm);
+  padding-block: 0.3rem;
+  border-bottom: 1px solid var(--clr-border);
+  color: var(--clr-text-muted);
+}
+
+.footer-hours-time {
+  font-weight: 600;
+  color: var(--clr-text);
+}
+
+/* ── Bottom bar ── */
+.footer-bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--sp-md);
+  padding-top: var(--sp-xl);
+  border-top: 1px solid var(--clr-border);
+}
+
+.footer-copy {
+  font-size: var(--text-sm);
+  color: var(--clr-text-faint);
+}
+
+.footer-copy strong {
+  color: var(--clr-accent);
+}
+
+.footer-copy-container {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.footer-powered {
+  font-size: var(--text-sm);
+  color: var(--clr-text-faint);
+}
+
+.footer-powered a {
+  color: var(--clr-accent);
+  text-decoration: none;
+  font-weight: 600;
+  transition: color var(--transition-fast);
+}
+
+.footer-powered a:hover {
+  color: #fff;
+}
+
+/* WhatsApp button green color */
+.footer-whatsapp-btn {
+  color: #25D366;
+}
+
+.footer-whatsapp-btn:hover {
+  background: rgba(37, 211, 102, 0.12);
+  border-color: #25D366;
+  color: #25D366;
+}
+
+/* ── Responsive ── */
+@media (min-width: 768px) {
+  .footer-inner {
+    grid-template-columns: 2fr 1fr 1fr;
+  }
+}
+
+@media (max-width: 767px) {
+  .footer-bottom {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}

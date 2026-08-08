@@ -1,0 +1,279 @@
+/* =============================================================
+   index.css Global design system for PERFECT Salon website
+   All color/spacing tokens as CSS custom properties.
+   ============================================================= */
+
+/* ── Google Fonts ── */
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400;0,9..40,500;0,9..40,700;1,9..40,400&display=swap');
+
+/* ── CSS Custom Properties (Design Tokens) ── */
+:root {
+  /* Colors */
+  --clr-bg:           #0d0d0d;
+  --clr-bg-2:         #141414;
+  --clr-bg-card:      #1a1a1a;
+  --clr-bg-card-hover:#212121;
+  --clr-surface:      #1f1f1f;
+  --clr-border:       rgba(255, 255, 255, 0.07);
+  --clr-border-hover: rgba(255, 190, 0, 0.35);
+
+  /* Accent amber/gold */
+  --clr-accent:       #ffbe00;
+  --clr-accent-dim:   rgba(255, 190, 0, 0.15);
+  --clr-accent-dark:  #cc9800;
+  --clr-accent-glow:  rgba(255, 190, 0, 0.25);
+
+  /* Pink secondary (echoing signage) */
+  --clr-pink:         #e8407a;
+  --clr-pink-dim:     rgba(232, 64, 122, 0.12);
+
+  /* Text */
+  --clr-text:         #f0f0f0;
+  --clr-text-muted:   #888888;
+  --clr-text-faint:   #555555;
+  --clr-heading:      #ffffff;
+
+  /* Spacing scale */
+  --sp-xs:  0.25rem;   /*  4px */
+  --sp-sm:  0.5rem;    /*  8px */
+  --sp-md:  1rem;      /* 16px */
+  --sp-lg:  1.5rem;    /* 24px */
+  --sp-xl:  2rem;      /* 32px */
+  --sp-2xl: 3rem;      /* 48px */
+  --sp-3xl: 3.5rem;    /* 56px */
+  --sp-4xl: 4rem;      /* 64px */
+
+  /* Typography */
+  --font-base: 'DM Sans', system-ui, sans-serif;
+  --text-sm:   0.875rem;
+  --text-base: 1rem;
+  --text-lg:   1.125rem;
+  --text-xl:   1.25rem;
+  --text-2xl:  1.5rem;
+  --text-3xl:  1.875rem;
+  --text-4xl:  2.25rem;
+  --text-5xl:  3rem;
+  --text-6xl:  3.75rem;
+
+  /* Border radius */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-xl: 24px;
+  --radius-full: 9999px;
+
+  /* Shadows */
+  --shadow-card:  0 2px 20px rgba(0, 0, 0, 0.4);
+  --shadow-hover: 0 8px 40px rgba(0, 0, 0, 0.6), 0 0 0 1px var(--clr-border-hover);
+  --shadow-glow:  0 0 30px var(--clr-accent-glow);
+
+  /* Transitions */
+  --transition-fast: 0.18s ease;
+  --transition-base: 0.28s ease;
+  --transition-slow: 0.4s ease;
+
+  /* Layout */
+  --max-width: 1200px;
+  --nav-height: 72px;
+}
+
+/* ── Reset & Base ── */
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+html::-webkit-scrollbar {
+  display: none;
+}
+
+body {
+  font-family: var(--font-base);
+  background-color: var(--clr-bg);
+  color: var(--clr-text);
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+  scrollbar-width: none;        /* Firefox */
+  -ms-overflow-style: none;     /* IE/Edge */
+}
+
+body::-webkit-scrollbar {
+  display: none;                /* Chrome/Safari/Webkit */
+}
+
+
+img, video {
+  max-width: 100%;
+  display: block;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  font-family: var(--font-base);
+  cursor: pointer;
+  border: none;
+  background: none;
+}
+
+ul, ol {
+  list-style: none;
+}
+
+/* ── Utility classes ── */
+.container {
+  width: 100%;
+  max-width: var(--max-width);
+  margin-inline: auto;
+  padding-inline: var(--sp-lg);
+}
+
+.section-label {
+  display: inline-block;
+  font-size: var(--text-sm);
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--clr-accent);
+  margin-bottom: var(--sp-sm);
+}
+
+.section-title {
+  font-size: clamp(var(--text-2xl), 4vw, var(--text-4xl));
+  font-weight: 700;
+  color: var(--clr-heading);
+  line-height: 1.15;
+  margin-bottom: var(--sp-md);
+}
+
+.section-subtitle {
+  font-size: var(--text-lg);
+  color: var(--clr-text-muted);
+  max-width: 54ch;
+  line-height: 1.7;
+}
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--sp-sm);
+  padding: 0.6rem 1.2rem;
+  border-radius: var(--radius-full);
+  font-size: var(--text-sm);
+  font-weight: 700;
+  font-family: var(--font-base);
+  transition: all var(--transition-base);
+  white-space: nowrap;
+  cursor: pointer;
+  width: fit-content;
+}
+
+.btn-primary {
+  background: var(--clr-accent);
+  color: #000;
+  box-shadow: 0 4px 20px var(--clr-accent-glow);
+}
+
+.btn-primary:hover {
+  background: var(--clr-accent-dark);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 32px var(--clr-accent-glow);
+}
+
+.btn-outline {
+  background: transparent;
+  color: var(--clr-text);
+  border: 1.5px solid var(--clr-border);
+}
+
+.btn-outline:hover {
+  border-color: var(--clr-accent);
+  color: var(--clr-accent);
+  transform: translateY(-2px);
+}
+
+/* Accent divider line */
+.accent-line {
+  width: 48px;
+  height: 4px;
+  background: linear-gradient(90deg, var(--clr-accent), var(--clr-pink));
+  border-radius: var(--radius-full);
+  margin-bottom: var(--sp-xl);
+}
+
+/* ── Star rating helper ── */
+.stars {
+  display: inline-flex;
+  gap: 2px;
+  color: var(--clr-accent);
+}
+
+/* ── Section padding ── */
+.section {
+  padding-block: var(--sp-4xl);
+}
+
+.section-alt {
+  background-color: var(--clr-bg-2);
+}
+
+/* ── Scrollbar ── */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--clr-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--clr-surface);
+  border-radius: var(--radius-full);
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--clr-accent-dark);
+}
+
+/* ── Responsive container ── */
+@media (max-width: 768px) {
+  :root {
+    --sp-4xl: 2.5rem;
+    --sp-3xl: 2rem;
+  }
+  .container {
+    padding-inline: var(--sp-md);
+  }
+  .section-subtitle {
+    font-size: var(--text-base);
+  }
+}
+
+/* ── Accessibility: skip link ── */
+.skip-link {
+  position: absolute;
+  top: -100%;
+  left: var(--sp-md);
+  z-index: 9999;
+  padding: 0.5rem 1rem;
+  background: var(--clr-accent);
+  color: #000;
+  font-weight: 700;
+  border-radius: var(--radius-sm);
+  transition: top var(--transition-fast);
+}
+
+.skip-link:focus {
+  top: var(--sp-md);
+}

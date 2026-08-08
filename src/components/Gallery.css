@@ -1,0 +1,148 @@
+/* Gallery.css */
+
+.gallery {
+  padding-block: var(--sp-4xl);
+}
+
+.gallery-header {
+  margin-bottom: var(--sp-3xl);
+}
+
+/* ── Mosaic grid ── */
+.gallery-mosaic {
+  display: grid;
+  grid-template-columns: repeat(12, 1fr);
+  grid-template-rows: repeat(3, 240px);
+  gap: var(--sp-sm);
+}
+
+/* ─── Cell placement — magazine-style mosaic ─── */
+/* Row 1: Big hero shot + 2 stacked verticals */
+.gm-1 { grid-column: 1 / 6;  grid-row: 1 / 3; }   /* large — interior */
+.gm-2 { grid-column: 6 / 9;  grid-row: 1 / 2; }   /* medium — wall art */
+.gm-3 { grid-column: 9 / 13; grid-row: 1 / 2; }   /* medium — storefront */
+
+/* Row 2: continuation */
+.gm-4 { grid-column: 6 / 10; grid-row: 2 / 3; }   /* medium — spa area */
+.gm-5 { grid-column: 10 / 13; grid-row: 2 / 3; }  /* small — product shelf */
+
+/* Row 3: Wide + small */
+.gm-6 { grid-column: 1 / 5;  grid-row: 3 / 4; }   /* medium — reception */
+.gm-7 { grid-column: 5 / 9;  grid-row: 3 / 4; }   /* medium — VIP room */
+.gm-8 { grid-column: 9 / 11; grid-row: 3 / 4; }   /* small — india wall */
+.gm-9 { grid-column: 11 / 13; grid-row: 3 / 4; }  /* small — waiting area */
+
+/* ── Each cell ── */
+.gallery-cell {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--clr-border);
+  cursor: pointer;
+  background: var(--clr-bg-card);
+}
+
+.gallery-cell img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.5s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.gallery-cell:hover img {
+  transform: scale(1.07);
+}
+
+/* Overlay */
+.gallery-cell-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to top,
+    rgba(0,0,0,0.75) 0%,
+    rgba(0,0,0,0.15) 45%,
+    transparent 100%
+  );
+  display: flex;
+  align-items: flex-end;
+  padding: var(--sp-md);
+  opacity: 0;
+  transition: opacity var(--transition-base);
+}
+
+.gallery-cell:hover .gallery-cell-overlay {
+  opacity: 1;
+}
+
+.gallery-cell-label {
+  font-size: var(--text-sm);
+  font-weight: 600;
+  color: #fff;
+  letter-spacing: 0.03em;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.gallery-cell-label::before {
+  content: '';
+  display: inline-block;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: var(--clr-accent);
+  flex-shrink: 0;
+}
+
+/* ── Accent border on hover ── */
+.gallery-cell::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: var(--radius-md);
+  border: 2px solid transparent;
+  transition: border-color var(--transition-base);
+  pointer-events: none;
+}
+
+.gallery-cell:hover::after {
+  border-color: rgba(255, 190, 0, 0.45);
+}
+
+/* ── Responsive — tablet ── */
+@media (max-width: 1023px) {
+  .gallery-mosaic {
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(4, 200px);
+  }
+
+  .gm-1 { grid-column: 1 / 4; grid-row: 1 / 3; }
+  .gm-2 { grid-column: 4 / 7; grid-row: 1 / 2; }
+  .gm-3 { grid-column: 4 / 7; grid-row: 2 / 3; }
+  .gm-4 { grid-column: 1 / 3; grid-row: 3 / 4; }
+  .gm-5 { grid-column: 3 / 5; grid-row: 3 / 4; }
+  .gm-6 { grid-column: 5 / 7; grid-row: 3 / 4; }
+  .gm-7 { grid-column: 1 / 3; grid-row: 4 / 5; }
+  .gm-8 { grid-column: 3 / 5; grid-row: 4 / 5; }
+  .gm-9 { grid-column: 5 / 7; grid-row: 4 / 5; }
+}
+
+/* ── Responsive — mobile ── */
+@media (max-width: 600px) {
+  .gallery-mosaic {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(5, 160px);
+    gap: 6px;
+  }
+
+  .gm-1 { grid-column: 1 / 3; grid-row: 1 / 2; }
+  .gm-2 { grid-column: 1 / 2; grid-row: 2 / 3; }
+  .gm-3 { grid-column: 2 / 3; grid-row: 2 / 3; }
+  .gm-4 { grid-column: 1 / 2; grid-row: 3 / 4; }
+  .gm-5 { grid-column: 2 / 3; grid-row: 3 / 4; }
+  .gm-6 { grid-column: 1 / 3; grid-row: 4 / 5; }
+  .gm-7 { grid-column: 1 / 2; grid-row: 5 / 6; }
+  .gm-8 { grid-column: 2 / 3; grid-row: 5 / 6; }
+  .gm-9 { display: none; }
+}

@@ -1,0 +1,125 @@
+/* Testimonials.css */
+
+.testimonials {
+  padding-block: var(--sp-4xl);
+  overflow: hidden;
+}
+
+.testimonials-header {
+  margin-bottom: var(--sp-3xl);
+}
+
+/* ── Auto-scrolling Marquee Track ── */
+.testimonials-track-wrapper {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+  -webkit-mask-image: linear-gradient(to right, transparent 0%, black 5%, black 95%, transparent 100%);
+  padding-block: var(--sp-md);
+}
+
+.reviews-grid {
+  display: flex;
+  gap: var(--sp-lg);
+  width: max-content;
+  animation: marqueeScroll 40s linear infinite;
+}
+
+.reviews-grid:hover {
+  animation-play-state: paused;
+}
+
+/* ── Review card ── */
+.review-card {
+  background: var(--clr-bg-card);
+  border: 1px solid var(--clr-border);
+  border-radius: var(--radius-lg);
+  padding: var(--sp-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--sp-md);
+  transition: all var(--transition-base);
+  position: relative;
+  min-width: 320px;
+  max-width: 320px;
+  flex-shrink: 0;
+  white-space: normal;
+}
+
+.review-card:hover {
+  border-color: var(--clr-border-hover);
+  background: var(--clr-bg-card-hover);
+  transform: translateY(-4px);
+  box-shadow: var(--shadow-hover);
+}
+
+/* Quote icon decoration */
+.quote-icon {
+  color: var(--clr-accent);
+  opacity: 0.4;
+  flex-shrink: 0;
+  transition: opacity var(--transition-base);
+}
+
+.review-card:hover .quote-icon {
+  opacity: 0.7;
+}
+
+.review-stars {
+  display: flex;
+  gap: 3px;
+  color: var(--clr-accent);
+}
+
+.review-text {
+  font-size: var(--text-base);
+  color: var(--clr-text-muted);
+  line-height: 1.75;
+  font-style: italic;
+  flex: 1;
+}
+
+/* Reviewer identity row */
+.reviewer-row {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-md);
+  padding-top: var(--sp-md);
+  border-top: 1px solid var(--clr-border);
+  margin-top: auto;
+}
+
+.reviewer-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--clr-accent) 0%, var(--clr-pink) 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 700;
+  font-size: var(--text-base);
+  color: #000;
+  flex-shrink: 0;
+}
+
+.reviewer-name {
+  font-size: var(--text-base);
+  font-weight: 600;
+  color: var(--clr-heading);
+}
+
+.reviewer-label {
+  font-size: var(--text-sm);
+  color: var(--clr-text-faint);
+}
+
+@keyframes marqueeScroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(calc(-50% - (var(--sp-lg) / 2))); }
+}
+
+.reviews-scroll-hint {
+  display: none;
+}
