@@ -3,7 +3,7 @@ import './Gallery.css';
 // All 9 gallery images real salon photos
 import img1  from '../assets/image copy.png';       // 1. Salon interior (main shot)
 import img2  from '../assets/image copy 3.png';     // 2. Wall artwork
-import img3  from '../assets/image.png';            // 3. Storefront
+
 import img4  from '../assets/image copy 5.png';     // 4. Hair spa / wash area
 import img5  from '../assets/image copy 2.png';     // 5. Product shelf
 import img6  from '../assets/image copy 7.png';     // 6. Reception desk
@@ -14,7 +14,7 @@ import img9  from '../assets/image copy 6.png';     // 9. Waiting area
 const CELLS = [
   { src: img1, label: 'Salon Interior',       cls: 'gm-1' },
   { src: img2, label: 'Style Wall',           cls: 'gm-2' },
-  { src: img3, label: 'Storefront',           cls: 'gm-3' },
+
   { src: img4, label: 'Hair Spa Station',     cls: 'gm-4' },
   { src: img5, label: 'Product Shelf',        cls: 'gm-5' },
   { src: img6, label: 'Reception',            cls: 'gm-6' },

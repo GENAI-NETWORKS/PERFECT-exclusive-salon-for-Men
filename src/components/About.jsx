@@ -27,7 +27,7 @@ export default function About() {
             <div className="accent-line" />
 
             <p className="about-body">
-              <strong>Cheap & Best</strong> is Salem's most trusted budget-friendly
+              <strong>PERFECT exclusive salon for men</strong> is Salem's most trusted premium
               grooming salon, located in the heart of{' '}
               <strong>Seerangapalayam</strong>. We believe every man deserves a sharp look
               without breaking the bank honest pricing, no gimmicks, just great cuts and
@@ -48,12 +48,12 @@ export default function About() {
           <div className="about-image-collage" aria-label="Photos of the salon interior">
             {/* Main large image */}
             <div className="collage-main">
-              <img src={interiorImg} alt="Cheap & Best Salon interior with styling chairs" loading="lazy" />
+              <img src={interiorImg} alt="PERFECT exclusive salon for men interior with styling chairs" loading="lazy" />
             </div>
 
             {/* Bottom-right secondary image */}
             <div className="collage-secondary">
-              <img src={vipRoomImg} alt="VIP pedicure room at Cheap & Best Salon" loading="lazy" />
+              <img src={vipRoomImg} alt="VIP pedicure room at PERFECT exclusive salon for men" loading="lazy" />
             </div>
 
             {/* Left accent image */}

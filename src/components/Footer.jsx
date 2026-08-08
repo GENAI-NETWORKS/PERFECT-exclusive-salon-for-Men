@@ -13,11 +13,11 @@ export default function Footer() {
           {/* ── Brand column ── */}
           <div className="footer-brand">
             <div className="footer-logo-row">
-              <img src={logoImg} alt="Cheap & Best logo" className="footer-logo-img" />
+              <img src={logoImg} alt="PERFECT exclusive salon for men logo" className="footer-logo-img" />
               <div>
-                <div className="footer-logo">Cheap <span>&amp;</span> Best</div>
+                <div className="footer-logo">PERFECT <span>exclusive salon for men</span></div>
                 <p className="footer-tagline">{BUSINESS.tagline}</p>
-                <span className="footer-perfect-badge">PERFECT Exclusive salon for Mens</span>
+
               </div>
             </div>
             <address className="footer-address" style={{ fontStyle: 'normal' }}>
@@ -46,7 +46,7 @@ export default function Footer() {
               </a>
               {/* WhatsApp contact */}
               <a
-                href={`https://wa.me/${BUSINESS.phoneRaw.replace('+','')}?text=Hello%20Cheap%20%26%20Best%20Salon!%20I'd%20like%20to%20know%20more%20about%20your%20services.`}
+                href={`https://wa.me/${BUSINESS.phoneRaw.replace('+','')}?text=Hello%20PERFECT%20exclusive%20salon%20for%20men!%20I'd%20like%20to%20know%20more%20about%20your%20services.`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="footer-icon-btn footer-whatsapp-btn"
@@ -91,7 +91,7 @@ export default function Footer() {
         {/* ── Bottom bar ── */}
         <div className="footer-bottom">
           <p className="footer-copy">
-            © {currentYear} <strong>Cheap &amp; Best</strong>. All rights reserved.
+            © {currentYear} <strong>PERFECT exclusive salon for men</strong>. All rights reserved.
           </p>
           <p className="footer-powered">
             powered by <a href="https://genaitechnology.in/" target="_blank" rel="noopener noreferrer">Gen-AI Tech | IT Solutions Salem</a>

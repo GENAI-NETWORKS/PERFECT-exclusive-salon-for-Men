@@ -76,15 +76,13 @@ export default function Hero() {
 
           {/* Main heading */}
           <h1 className="hero-title">
-            <span className="hero-title-accent">Cheap &amp; Best</span>
+            <span className="hero-title-accent">PERFECT</span>
           </h1>
-          <p className="hero-tagline">Affordable Men's Salon</p>
-          <div className="hero-perfect-badge">
-            <span className="hero-perfect-text">PERFECT Exclusive salon for Mens</span>
-          </div>
+          <p className="hero-tagline">Exclusive Salon for Men</p>
+
 
           <p className="hero-subtitle">
-            Budget-friendly haircuts, beard styling & premium grooming in{' '}
+            Exclusive haircuts, beard styling & premium grooming in{' '}
             <strong style={{ color: '#fff' }}>Seerangapalayam, Salem</strong>.
           </p>
 

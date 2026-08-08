@@ -12,9 +12,9 @@ export const NAV_LINKS = [
 ];
 
 export const BUSINESS = {
-  name:    'Cheap & Best',
-  tagline: "Affordable Men's Salon",
-  subheading: 'Affordable, No-Nonsense Grooming in Salem',
+  name:    'PERFECT exclusive salon for men',
+  tagline: "Exclusive Salon for Men",
+  subheading: 'Premium, Exclusive Grooming in Salem',
   address: '77, Rajaji Road, West, Seerangapalayam, Salem (M.Corp.), Tamil Nadu 636007',
   phone:   '96777 69877',
   phoneRaw: '9677769877',

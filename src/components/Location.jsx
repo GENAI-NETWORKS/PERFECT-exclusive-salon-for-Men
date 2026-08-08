@@ -139,7 +139,7 @@ export default function Location() {
               target="_blank"
               rel="noopener noreferrer"
               className="directions-btn"
-              aria-label="Open Google Maps for directions to Cheap & Best Salon"
+              aria-label="Open Google Maps for directions to PERFECT exclusive salon for men"
             >
               <Navigation size={18} />
               Get Directions
@@ -148,12 +148,12 @@ export default function Location() {
             {/* Map embed */}
             <div className="map-wrap" aria-label="Google Maps showing salon location">
               <iframe
-                title="Cheap & Best Google Maps"
+                title="PERFECT exclusive salon for men Google Maps"
                 src={BUSINESS.mapsEmbedSrc}
                 allowFullScreen=""
                 loading="lazy"
                 referrerPolicy="no-referrer-when-downgrade"
-                aria-label="Map of Cheap & Best location at 77 Rajaji Road, Salem"
+                aria-label="Map of PERFECT exclusive salon for men location at 77 Rajaji Road, Salem"
               />
             </div>
           </div>

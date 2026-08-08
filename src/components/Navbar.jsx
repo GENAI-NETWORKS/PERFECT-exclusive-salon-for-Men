@@ -43,11 +43,11 @@ export default function Navbar() {
       <nav className={`navbar${scrolled ? ' scrolled' : ''}`} role="navigation" aria-label="Main navigation">
         <div className="container">
           {/* Logo */}
-          <a href="#home" className="nav-logo" onClick={closeMenu} aria-label="Cheap & Best go to home">
-            <img src={logoImg} alt="Cheap & Best logo" className="nav-logo-img" />
+          <a href="#home" className="nav-logo" onClick={closeMenu} aria-label="PERFECT exclusive salon for men go to home">
+            <img src={logoImg} alt="PERFECT exclusive salon for men logo" className="nav-logo-img" />
             <div className="nav-logo-text">
-              <span className="nav-logo-name">Cheap <span className="nav-logo-amp">&</span> Best</span>
-              <span className="nav-logo-tag">Affordable Men's Salon</span>
+              <span className="nav-logo-name">PERFECT</span>
+              <span className="nav-logo-tag">exclusive salon for men</span>
             </div>
           </a>
 
@@ -106,7 +106,7 @@ export default function Navbar() {
         aria-modal="true"
         aria-label="Mobile navigation"
       >
-        <div className="mobile-menu-brand">Cheap & Best</div>
+        <div className="mobile-menu-brand">PERFECT exclusive salon for men</div>
         {NAV_LINKS.map((link) => (
           <a
             key={link.href}
